@@ -1,0 +1,155 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e9e5ff, #dceeff);
+  color: #292344;
+}
+
+.todo-container {
+  width: 90%;
+  max-width: 850px;
+  margin: 45px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #6446c7;
+}
+
+.task-summary {
+  display: flex;
+  justify-content: space-around;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.task-summary div {
+  background: #f0edff;
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px;
+  flex: 1;
+}
+
+.task-summary h2 {
+  color: #6446c7;
+  margin: 5px;
+}
+
+.task-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 150px;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 11px 16px;
+  background: #6446c7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #49329a;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.filter-buttons .active {
+  background: #302064;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f7f6fc;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+}
+
+.task-details {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.task-details h3 {
+  margin: 0 0 5px;
+}
+
+.task-details p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.completed .task-details h3 {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .todo-container {
+    width: 94%;
+    padding: 18px;
+    margin: 20px auto;
+  }
+
+  .task-summary {
+    gap: 6px;
+  }
+
+  .task-summary div {
+    padding: 8px 3px;
+  }
+
+  .task-item {
+    flex-wrap: wrap;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-form input,
+  .task-form button {
+    width: 100%;
+  }
+}
